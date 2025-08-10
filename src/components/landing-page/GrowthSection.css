@@ -1,0 +1,97 @@
+.text-gradient {
+  background: linear-gradient(180deg, #224A9A 0%, #1C3D80 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.tab-button {
+  transition: all 0.2s ease-in-out;
+}
+
+.tab-button:hover:not(.active) {
+  transform: translateY(-2px);
+}
+
+.card-gradient {
+  background: linear-gradient(180deg, #FFD695 0%, #63BDE9 100%);
+}
+
+.checkmark-icon {
+  color: #27AE60;
+}
+
+.font-montserrat {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.tab-container {
+  position: relative;
+  width: 100%;
+}
+
+.tab-panel {
+  width: 100%;
+  display: none;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.tab-panel.active {
+  display: block;
+  opacity: 1;
+}
+
+.feature-card {
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.rounded-card {
+  border-radius: 16px;
+}
+
+@media (max-width: 768px) {
+  .tabs-container {
+    overflow-x: auto;
+    padding-bottom: 12px;
+  }
+}
+
+@media (max-width: 640px) {
+  .tab-buttons-container {
+    flex-direction: column;
+  }
+}
+
+.quotation-image {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; 
+}
+
+.scrollbar-hide {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+  .scrollbar-hide {
+  }
+  
+  .mobile-tabs-container {
+    min-height: auto;
+    height: auto;
+  }
+  
+  .mobile-tabs-container .scrollbar-hide {
+    padding-right: 1rem;
+  }
+}

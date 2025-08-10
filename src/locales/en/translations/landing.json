@@ -1,0 +1,344 @@
+{
+  "heroSection": {
+    "title": {
+      "part1": "Supercharge Your Travel,",
+      "part2": "Sales with AI Travel Agent."
+    },
+    "subtitle": "Say hello to your new top-performing team member — a smart AI travel agent that lives on your website, engages every visitor in real time, builds full itineraries, and helps you close bookings faster than ever. No downtime. No missed leads. No limits.",
+    "features": {
+      "aiPowered": "AI-Powered",
+      "automationWorkflow": "Automation Workflow",
+      "fullyWhiteLabeled": "Fully White-Labeled"
+    },
+    "inputPlaceholder": "Enter your WhatsApp Number",
+    "categories": {
+      "flights": "Flights",
+      "hotels": "Hotels",
+      "transfers": "Transfers",
+      "experiences": "Experiences"
+    },
+    "expertQuote": {
+      "text": "\"I'm so impressed with VBooking's smart booking solutions - they've transformed our travel agency. We've grown by 40% just this year!\"",
+      "author": "Ahmed Mohamed",
+      "position": "General Manager, Al-Ahram Travel"
+    },
+    "labels": {
+      "trustedBy": "Trusted by over",
+      "agencies": "500+ travel agencies"
+    },
+    "partnerSection": {
+      "label1": "Tour Operators",
+      "label2": "Local Supply"
+    }
+  },
+  "navbar": {
+    "navLinks": {
+      "tools": "Tools",
+      "features": "Features",
+      "product": "Our Product",
+      "whyUs": "Why Us",
+      "contact": "Contact Us"
+    },
+    "language": "EN",
+    "getStarted": "Get Started Now"
+  },
+  "beforeAfterSection": {
+    "title": "Your Brand. Your Platform.",
+    "highlightedTitle": "Total Control.",
+    "subtitle": "Your AI travel agent works for you — fully branded, deeply integrated, and totally customized to match your voice, offers, and workflows.",
+    "heading": "Features :",
+    "buttonText": "Customize Your AI Agent Now",
+    "features": [
+      "Instantly responds to every lead on your website — no delays, no drop-offs.",
+      "Builds personalized, full itineraries with flights, hotels, and activities in seconds",
+      "Captures and organizes traveler preferences automatically with smart conversation flows",
+      "Sends beautiful, branded quotes instantly via web link, email, PDF, or WhatsApp.",
+      "Integrates with your suppliers or affiliate networks with zero code required",
+      "Learns from every interaction to improve sales conversations and trip suggestions",
+      "Works across desktop, tablet, and mobile — always available, always on-brand"
+
+
+    ],
+    "altBefore": "Before image",
+    "altAfter": "After image",
+    "altCheck": "Check"
+  },
+  "productsSection": {
+    "title": "Your Smartest Travel Employee — On Autopilot",
+    "subtitle": "Like a human agent—but lightning fast, data-smart, and never off-duty.",
+    "products": [
+      "Real-Time Chat",
+      "Trip Planner",
+      "Affiliate Ready",
+      "Brand Aligned"
+    ],
+
+        "productsDesc": [
+      "Engages travelers instantly via smart conversation",
+      "Creates full journeys with flights, stays, and more",
+      "Sells via your supply or integrated partners",
+      "Works with your logo, brand voice, and business model"
+    ],
+    "navigation": {
+      "previous": "Previous",
+      "next": "Next"
+    }
+  },
+  "travelAgencyProblemsSection": {
+    "title": "The Travel Industry Has Changed.",
+    "titleHighlight": "Has Your Agency?",
+    "subtitle": "If you're still quoting through PDFs and managing bookings in spreadsheets, it's time to rethink your tools — or risk disappearing from the map.",
+    "videoTitle": "Travel Industry Video",
+    "altError": "Error",
+    "problems": [
+      "Your website doesn’t convert sales — just collects views",
+      "Lead qualification is manual, slow, and inconsistent",
+      "Itineraries take too long to build manually",
+      "Quote process is slow, clunky, and unbranded",
+      "Sales depend on team availability, not systems",
+      "Scaling requires hiring — and leads to burnout"
+    ]
+  },
+  "growthSection": {
+    "title": "Want Growth? Want Sales?",
+    "titleHighlight": "It’s AI Travel Agent .",
+    "subtitle": "Your AI travel agent isn’t just another tool — it’s a revenue engine that captures, converts, and closes business while you focus on growth. Say goodbye to bottlenecks and hello to intelligent automation.",
+    "tabs": [
+      {
+        "id": "turbo-booking-engine",
+        "name": "Customizable",
+        "alt": "Turbo Booking Engine Icon"
+      },
+      {
+        "id": "itinerary-creator",
+        "name": "Boost engagement",
+        "alt": "Itinerary Creator Icon"
+      },
+      {
+        "id": "turbo-travel-crm",
+        "name": "Enquiry management",
+        "alt": "Turbo Travel CRM Icon"
+      },
+      {
+        "id": "itinerary-creator",
+        "name": "Itinerary Creator",
+        "alt": "AI Travel Agent Icon"
+      },
+      {
+        "id": "turbo-travel-crm ",
+        "name": "Travel CRM",
+        "alt": "Virtual Booking Desk Icon"
+      },
+      {
+        "id": "AI-Travel-Agent ",
+        "name": "AI Travel Agent",
+        "alt": "Web Builder Icon"
+      },
+       {
+        "id": "web-builderw",
+        "name": "Virtual Booking Desk",
+        "alt": "Web Builder Icon"
+      }
+
+
+    ]
+  },
+  "adsHeader": {
+    "dontMissOut": "Don't Miss Out",
+    "promotion": "500$ hotel credit when you launch your booking engine!",
+    "altGiftIcon": "Gift Icon"
+  },
+"comparisonSection": {
+  "titlePart1": "AI Travel Agent",
+  "vs": "vs",
+  "titlePart2": "Traditional Travel Tools",
+  "subtitle": "Why settle for outdated systems? See how Turbo stacks up against the rest.",
+  "headers": {
+    "feature": "Feature",
+    "turbo": "AI Travel Agent",
+    "traditionalCRM": "Traditional Travel CRM",
+    "manualTools": "Manual Tools & Spreadsheets"
+  },
+  "features": [
+      {
+        "name": "Real-time customer engagement",
+        "vbooking": "Instant, 24/7 via chat",
+        "traditionalCRM": "Manual and delayed"
+      },
+      {
+        "name": "Branded quote generation",
+        "vbooking": "1-click, personalized",
+        "traditionalCRM": "Manual, time-consuming"
+      
+      },
+      {
+        "name": "Full itinerary automation",
+        "vbooking": "Done within seconds",
+        "traditionalCRM": "Requires hours of agent work"
+
+      },
+      {
+        "name": "Lead capture & CRM auto-save",
+        "vbooking": "Structured and automatic",
+        "traditionalCRM": "Manual data entry"
+
+      },
+      {
+        "name": "Learning and adapting",
+        "vbooking": "AI improves with every conversation",
+        "traditionalCRM": "No learning capability"
+     
+      },
+      {
+        "name": "Scalable without hiring",
+        "vbooking": "Handles unlimited inquiries",
+        "traditionalCRM": "Limited by team size"
+      },
+      {
+        "name": "Supplier integration",
+        "vbooking": "API or affiliate-ready",
+        "traditionalCRM": "Requires developer setup"
+     
+      },
+      {
+        "name": "Consistency across devices",
+        "vbooking": "Mobile/tablet/desktop-optimized",
+        "traditionalCRM": "Varies by tool or platform"
+     
+      },
+      {
+        "name": "Custom branding",
+        "vbooking": "Fully matches your logo, voice & colors",
+        "traditionalCRM": "Generic or fixed interfaces"
+
+      },
+      {
+        "name": "Cost of growth",
+        "vbooking": "Scales without new hires",
+        "traditionalCRM": "Expensive with added staff"
+      
+      }
+    ]
+  },
+  "bookDemoSection": {
+    "title": "Let's Elevate Your",
+    "titleHighlight": "Travel Business",
+    "subtitle": "Whether you're scaling a boutique agency or managing group tours, your AI travel agent is ready to deliver faster service, smarter offers, and stronger results — all under your brand.",
+    "optionsTitle": "What would you like to do with Turbo Booking Engine؟?",
+    "options": {
+      "buildTravelBrand": "Build Travel Brand",
+      "manageClientBookings": "Manage Client Bookings",
+      "automateOperations": "Automate Operations",
+      "rankOnGoogle": "Rank on Google",
+      "sellTravelPackages": "Sell Travel Packages",
+      "growSales": "Grow Sales",
+      "convertMoreLeads": "Convert More Leads"
+    },
+    "form": {
+      "title": "Book your free personalized demo",
+      "subtitle": "Discover how to boost your sales and efficiency",
+      "name": "Name",
+      "namePlaceholder": "Enter Your Name",
+      "email": "Work Email",
+      "emailPlaceholder": "Enter Your Email",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Enter Your WhatsApp Number",
+      "company": "Company Name",
+      "companyPlaceholder": "Enter Your Company Name",
+      "submitButton": "Start Growing Now",
+      "companySize": "Company Size",
+      "companySizePlaceholder": "Select company size",
+      "companyWebsite": "Company website",
+      "companyWebsitePlaceholder": "Enter your website link, if available"
+    },
+    "contact": {
+      "address": "Dubai, UAE | API World Tower - Office 2004",
+      "email": "info@vbooking.ai",
+      "phone": "+971522295604"
+    }
+  },
+  "footer": {
+    "logoAlt": "VBooking Logo",
+    "columns": {
+      "technology": {
+        "title": "Our Technology",
+        "links": [
+          "AI and Machine Learning",
+          "NLT Powered Search",
+          "DevOps",
+          "Automation",
+          "Measurable",
+          "Decentralize Serves"
+        ]
+      },
+      "product": {
+        "title": "Our Product",
+        "links": [
+          "Turbo Booking engine",
+          "AI Agent",
+          "Travel CRM",
+          "Engaging Holiday",
+          "Live Booking Desk",
+          "Operator App"
+        ]
+      },
+      "community": {
+        "title": "Our community",
+        "links": [
+          "Join as a Traveler",
+          "Academy",
+          "Moments",
+          "VBooking Hub",
+          "Mentoring",
+          "Memories"
+        ]
+      },
+      "business1": {
+        "title": "Business with us",
+        "links": [
+          "List your property",
+          "Claim your business",
+          "Turbo Travel Suite",
+          "Travel Expert Program",
+          "Agent Portal Login"
+        ]
+      },
+      "business2": {
+        "title": "Business with us",
+        "links": [
+          "About us",
+          "Contact us",
+          "Enquiries",
+          "Investor relations",
+          "Partner with us",
+          "support@vbooking.com"
+        ]
+      },
+      "business3": {
+        "title": "Business with us",
+        "links": [
+          "Blog",
+          "FAQs",
+          "Training",
+          "Privacy Policy"
+        ]
+      }
+    },
+    "social": {
+      "connectText": "Connect with us",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "tiktok": "Tiktok"
+    },
+    "bottom": {
+      "awards": "Awards: Best Travel Tech 2022",
+      "trusted": "Trusted by 10,000+ agents globally",
+      "payments": "Secure Payments",
+      "mastercard": "Mastercard",
+      "visa": "Visa",
+      "paypal": "PayPal",
+      "copyright": "© 2025 V Booking. All rights reserved.",
+      "poweredBy": "Designed and Powered by V Booking Tech Solutions."
+    }
+  }
+}

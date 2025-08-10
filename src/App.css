@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+body {
+    font-family: 'Poppins', 'Alexandria', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Arabic font style */
+[dir="rtl"] body {
+    font-family: 'Alexandria', 'Poppins', sans-serif;
+}
+/* In your CSS file */
+.custom-phone-input .form-control::placeholder {
+  color: black !important;
+}

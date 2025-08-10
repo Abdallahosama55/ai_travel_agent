@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="28" cy="28" r="20" fill="#FFFFFF" stroke="#A126A6" stroke-width="2"/>
+  <path d="M28 16V28L36 36" stroke="#A126A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 18L44 16" stroke="#A126A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 30H48" stroke="#A126A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 42L44 44" stroke="#A126A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 46V48" stroke="#A126A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14 42L12 44" stroke="#A126A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 30H10" stroke="#A126A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14 18L12 16" stroke="#A126A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 10V8" stroke="#A126A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="45" cy="14" r="6" fill="#FFDE59" stroke="#A126A6" stroke-width="1.5"/>
+  <path d="M45 11V14H48" stroke="#A126A6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

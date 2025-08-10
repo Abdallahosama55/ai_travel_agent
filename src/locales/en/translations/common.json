@@ -1,0 +1,386 @@
+{
+  "header": {
+    "home": "Home",
+    "home2": "Home2",
+    "about": "About",
+    "hotels": "Hotels",
+    "flights": "Flights",
+    "activities": "Activities",
+    "contact": "Contact",
+    "login": "Login",
+    "signup": "Sign Up",
+    "searchPlaceholder": "Search destinations, hotels, flights..."
+  },
+  "hero": {
+    "title": "Dubai Tourism: Your Complete Travel Guide to the Gem of the Emirates",
+    "overview": "Overview",
+    "overviewText": "Dubai is one of the most popular tourist destinations in the world, offering a unique blend of traditional Arab culture and modernity. From stunning skyscrapers to golden sandy beaches, there's something for everyone in this vibrant city."
+  },
+  "heroSection": {
+    "title": "Tourism in Dubai: Your Complete Travel Guide to the Jewel of the UAE",
+    "overview": "Overview",
+
+    "description": "This guide takes you deep into the soul of the city — from soaring landmarks and cultural districts to adrenaline-fueled adventures and quiet, sunlit moments by the beach. And whether you're coming for the thrill, the luxury, or the story behind it all, plan your trip with the genie to <dubai>Dubai</dubai> — and let each section lead you one step closer to the adventure."  },
+  "knowledgeCenter": {
+    "title": "Traveler's Guide",
+    "attractions": "Attractions",
+    "thingsToDo": "Things To Do",
+    "hotelDeals": "Hotel Deals",
+    "restaurant": "Restaurants",
+    "family": "Family",
+    "tipsAndTricks": "Tips & Tricks"
+  },
+  "aiAssistant": {
+    "subtitle": "Trip planning made easier than ever!",
+    "title": "Meet Genie - Your Smart Travel Assistant",
+    "description": "Whether you're exploring new destinations or planning a detailed itinerary, Genie helps you design the perfect trip by telling us your preferences - destination, dates, interests. We'll take care of the rest.",
+    "features": ["Smart Recommendations", "Instant Assistance", "Custom Trip Planning"],
+    "buttonText": "Ask Genie"
+  },
+  "twoColumn": {
+    "transportation": {
+      "title": "Getting Around",
+      "subtitle": "Transportation in Dubai",
+      "content": "Dubai has an advanced and comfortable public transportation system that makes it easy for tourists to explore the city. You can choose between metro, buses, tram, and taxis, depending on your destination and budget.",
+      "ctaButton": {
+        "label": "Plan Your Perfect Trip with VBooking"
+      }
+    },
+    "weather": {
+      "title": "Weather Conditions",
+      "subtitle": "When to Visit Dubai",
+      "content": "Dubai enjoys sunny weather year-round, with temperatures peaking during the summer months. The best time to visit is from November to April when the weather is more moderate and suitable for outdoor activities.",
+      "bestTime": "Best Time",
+      "hotSeason": "Hot Season"
+    }
+  },
+ 
+  "faqSection": {
+    "title": "Frequently Asked Questions",
+    "questions": [
+      {
+        "question": "What's the best way to get around Dubai?",
+        "answer": "The Dubai Metro is an excellent option for getting around the city, and it's clean, efficient, and fully air-conditioned. Taxis are also widely available and relatively affordable."
+      },
+      {
+        "question": "How many days should I spend in Dubai?",
+        "answer": "For a comprehensive experience, we recommend staying in Dubai for at least 5-7 days. This will give you enough time to explore the main attractions, take a desert safari, shop, and enjoy the restaurants."
+      },
+      {
+        "question": "Is Dubai safe for tourists?",
+        "answer": "Yes, Dubai is considered one of the safest cities in the world for tourists. Crime rates are extremely low, and the city has strict laws that ensure public safety."
+      },
+      {
+        "question": "What currency is used in Dubai?",
+        "answer": "The currency used in Dubai is the United Arab Emirates Dirham (AED). Credit cards are widely accepted, but it's good to have some cash for smaller purchases."
+      },
+      {
+        "question": "What's the dress code in Dubai?",
+        "answer": "While Dubai is modern and cosmopolitan, it's respectful to dress modestly in public places. Swimwear is acceptable at beaches and pools, but cover up when leaving these areas."
+      }
+    ]
+  },
+  "contentSections": {
+    "attractions": {
+      "sectionNumber": "01",
+      "title": "TOP ATTRACTIONS",
+      "description": "Dubai's landmarks are more than photo ops — they're immersive experiences. From the towering Burj Khalifa to the visionary Museum of the Future, each attraction tells a story of ambition, culture, and wonder. Book your trip with a travel expert in Dubai and explore the city's most iconic sights, one unforgettable stop at a time.",
+      "cards": [
+        {
+          "title": "Burj Khalifa",
+          "description": "The tallest building in the world, offering panoramic views from its sky-high observation decks."
+        },
+        {
+          "title": "Palm Jumeirah",
+          "description": "A man-made island shaped like a palm tree, home to luxury resorts, beaches, and the iconic Atlantis The Palm."
+        },
+        {
+          "title": "Dubai Marina",
+          "description": "A vibrant waterfront district filled with skyscrapers, restaurants, and the famous Marina Walk."
+        },
+        {
+          "title": "Al Fahidi Historical District",
+          "description": "Step back in time through narrow lanes, traditional wind towers, and museums that reveal Dubai's roots."
+        },
+        {
+          "title": "Dubai Creek",
+          "description": "The historic heart of the city where old-world charm meets local culture — best explored via a traditional abra boat ride."
+        }
+      ]
+    },
+    "thingsToDo": {
+      "sectionNumber": "02",
+      "title": "THINGS TO DO",
+      "description": "Whether you're racing across desert dunes, gliding along the Marina on a dhow, or skydiving over Palm Jumeirah, Dubai offers experiences that thrill, relax, and inspire — all in one day. This city was made for unforgettable moments. Let AI design your trip to Dubai and uncover the activities that match your rhythm, your style, and your sense of adventure.",
+      "cards": [
+        {
+          "title": "Desert Safari",
+          "description": "Ride 4x4s over sand dunes, enjoy camel rides, and dine under the stars at a Bedouin-style desert camp."
+        },
+        {
+          "title": "Dhow Cruise Dubai Marina",
+          "description": "Set aboard a traditional wooden dhow with dinner, music, and views of the illuminated skyline along the Marina."
+        },
+        {
+          "title": "Hot Air Balloon Ride",
+          "description": "Float above the desert at sunrise for breathtaking views of golden dunes and roaming wildlife."
+        },
+        {
+          "title": "Sky Views Edge Walk",
+          "description": "Walk along the outer edge of a skyscraper — 219 meters above Downtown — for a thrilling open-air adventure."
+        },
+        {
+          "title": "Helicopter Tour",
+          "description": "See Dubai from above with aerial views of Palm Jumeirah, Burj Khalifa, and the turquoise coastline."
+        }
+      ]
+    },
+    "hotelDeals": {
+      "sectionNumber": "03",
+      "title": "HOTEL DEALS",
+      "description": "From beachfront luxury to budget-friendly comfort, Dubai offers stays for every style and traveler. The right hotel can turn a good trip into a great one. Your trip in Dubai begins with a professional travel expert — find the perfect place to stay now.",
+      "cards": [
+        {
+          "title": "Atlantis The Palm",
+          "description": "An iconic luxury resort on Palm Jumeirah, featuring water park thrills, a dolphinarium, private beach, and underwater suites."
+        },
+        {
+          "title": "Armani Hotel Dubai",
+          "description": "A sleek, high-end hotel inside Burj Khalifa, designed by Giorgio Armani — perfect for style-conscious travelers who want to stay in the heart of Downtown."
+        },
+        {
+          "title": "Rove Downtown",
+          "description": "A trendy, affordable option with Instagram-worthy spaces, a casual restaurant, and an outdoor pool with Burj Khalifa views."
+        },
+        {
+          "title": "Jumeirah Beach Hotel",
+          "description": "A family-favorite beachfront resort shaped like a wave, offering private beach access, water sports, and stunning views of Burj Al Arab."
+        },
+        {
+          "title": "Premier Inn Dubai Al Jaddaf",
+          "description": "A reliable, affordable hotel with comfortable rooms, rooftop pool, and free shuttle service to malls and beaches."
+        }
+      ]
+    },
+    "restaurant": {
+      "sectionNumber": "04",
+      "title": "RESTAURANT",
+      "description": "Dubai's culinary scene is as diverse as its skyline — blending rich Emirati traditions with global flavors in every bite. Whether you're after authentic street food or rooftop fine dining, the city never disappoints. Discover Dubai with an AI assistant and let your taste buds lead the way.",
+      "cards": [
+        {
+          "title": "Zuma Dubai",
+          "description": "A globally acclaimed Japanese izakaya-style restaurant, offering sleek interiors and world-class contemporary Japanese cuisine."
+        },
+        {
+          "title": "Al Fanar Restaurant & Café",
+          "description": "Step into old Dubai with this Emirati restaurant, serving traditional dishes in a heritage-style setting that feels like a time capsule."
+        },
+        {
+          "title": "Cé La Vi Dubai",
+          "description": "Located atop Address Sky View, it's known for its rooftop views of Burj Khalifa, fusion cuisine, and vibrant nightlife ambiance."
+        },
+        {
+          "title": "Reif Japanese Kushiyaki",
+          "description": "An award-winning casual Japanese eatery by Chef Reif Othman, famous for its creative kushiyaki skewers and ramen."
+        },
+        {
+          "title": "Pierchic",
+          "description": "Set on a pier over the Arabian Gulf, this upscale seafood spot combines ocean views with fresh, Mediterranean-inspired cuisine."
+        }
+      ]
+    },
+    "family": {
+      "sectionNumber": "05",
+      "title": "FAMILY",
+      "description": "Dubai is a playground for all ages — with theme parks, water adventures, and hands-on attractions designed to delight both kids and parents. Every day brings a new chance to explore, learn, and laugh together. Plan your perfect trip, with the push of a button and create unforgettable memories for the whole family.",
+      "cards": [
+        {
+          "title": "IMG Worlds of Adventure",
+          "description": "One of the world's largest indoor theme parks, packed with Marvel characters, dinosaurs, and Cartoon Network zones for all ages."
+        },
+        {
+          "title": "Dubai Aquarium & Underwater Zoo",
+          "description": "Located in Dubai Mall, this massive aquarium lets kids walk through a tunnel surrounded by sharks, rays, and thousands of marine animals."
+        },
+        {
+          "title": "Dubai Parks and Resorts",
+          "description": "A mega entertainment complex home to LEGOLAND, Motiongate, and Riverland — perfect for a full day of family fun."
+        },
+        {
+          "title": "Dubai Safari Park",
+          "description": "Get up close with over 3,000 animals in themed zones like African, Asian, and Arabian villages, with interactive shows and eco-friendly rides."
+        },
+        {
+          "title": "The Green Planet",
+          "description": "A unique tropical rainforest experience where kids can learn about plants, birds, reptiles, and exotic wildlife through interactive exploration."
+        }
+      ]
+    },
+    "tipsAndTricks": {
+      "sectionNumber": "06",
+      "title": "TIPS AND TRICK",
+      "description": "Before you go, it helps to know the basics — from the best time to visit and how to dress, to getting around by metro, taxi, or rideshare. Dubai is welcoming, efficient, and safe, but a few local insights can make your trip even smoother. Try intelligent trip planning to Dubai and travel with confidence from day one.",
+      "cards": [
+        {
+          "title": "Metro is Your Best Friend",
+          "description": "Dubai Metro is fast, clean, and connects all major tourist areas — including the airport, Burj Khalifa, and Dubai Marina — for just a few dirhams per ride."
+        },
+        {
+          "title": "Weekends Are Now Saturday-Sunday",
+          "description": "The UAE recently updated its weekend — government offices, banks, and schools now follow a Saturday-Sunday weekend schedule. This is helpful when planning visits to markets or city tours."
+        },
+        {
+          "title": "Use AI to Customize Your Experience",
+          "description": "Instead of planning everything manually, try platforms like VBooking to build your own AI-assisted itinerary. It helps you find the best time slots, routes, and even restaurant bookings — tailored to your preferences."
+        },
+        {
+          "title": "Avoid Peak Sun Hours (12–4 PM)",
+          "description": "During hotter months (May–September), avoid outdoor activities during midday. Plan sightseeing in the early morning or late afternoon, especially for places like desert safaris or open markets."
+        },
+        {
+          "title": "Tipping Is Appreciated, Not Mandatory",
+          "description": "It's customary to tip around 10–15% at restaurants and for services, though it's not required. Many places already include a service charge."
+        }
+      ]
+    }
+  },
+  "travelInfoSection": {
+    "transportation": {
+      "title": "Transportation: Easy Arrivals & Seamless Travel",
+      "subtitle": "",
+      "headerBgColor": "#A8DCE1",
+      "headerTextColor": "#003F8A",
+      "bgColor": "#A8DCE1",
+      "textColor": "#003F8A",
+      "transportIcons": [
+        { "src": "/images/icons/airplane-icon.svg", "alt": "Airplane" },
+        { "src": "/images/icons/arrow2.svg", "alt": "Arrow" },
+        { "src": "/images/icons/car-icon.svg", "alt": "Car" },
+        { "src": "/images/icons/arrow2.svg", "alt": "Arrow" },
+        { "src": "/images/icons/train.svg", "alt": "Train" }
+      ],
+      "mainContent": [""],
+      "sections": [
+        {
+          "title": "Arriving in Dubai",
+          "content": ["Most visitors land at Dubai International Airport (DXB) — just 15 minutes from Downtown, with quick customs, metro access, and luxury lounges. For Expo City and southern areas, Al Maktoum Airport (DWC) is 40-45 minutes away. Both offer taxis, private transfers, and public transport."]
+        },
+        {
+          "title": "Getting Around",
+          "content": ["Dubai's transport is modern, fast, and tourist-friendly."]
+        },
+        {
+          "title": "Metro",
+          "content": ["Clean, driverless, and perfect for major sites like Burj Khalifa and Dubai Mall."]
+        },
+        {
+          "title": "Taxis & Ride-Hailing",
+          "content": ["Widely available, metered, and safe — with Uber, Careem, and specialty options."]
+        },
+        {
+          "title": "Tram & Monorail",
+          "content": ["Great for JBR, Marina, and Palm Jumeirah attractions."]
+        },
+        {
+          "title": "Domestic & Regional Travel",
+          "content": ["While Dubai has no domestic flights, Abu Dhabi and Sharjah are just 1–2 hours away via bus or private transfer."]
+        }
+      ]
+    },
+    "visitTiming": {
+      "title": "Best Time to Visit",
+      "subtitle": "",
+      "iconSrc": "/images/icons/Calendar.svg",
+      "headerBgColor": "#9C25A0",
+      "headerTextColor": "white",
+      "bgColor": "#9C25A0",
+      "textColor": "white",
+      "chartImg": "/images/icons/temp-img.svg",
+      "showTemperatureChart": true,
+      "mainContent": [""],
+      "sections": [
+        {
+          "title": "Arriving in Dubai",
+          "content": [
+            "Dubai is a year-round destination, but the best time to visit is from November to March, when the weather is mild (24°C–30°C) and ideal for outdoor activities. This peak season offers perfect conditions for desert safaris, beach days at JBR or Palm Jumeirah, and exploring attractions like Global Village and Dubai Miracle Garden.",
+            "Major events include the Dubai Shopping Festival (Dec–Jan), Dubai Food Festival (Feb–Mar), and Art Dubai (March).",
+            "From April to October, the heat can be intense (often over 40°C), but it's a great time for indoor attractions like Dubai Mall, Ski Dubai, and luxury shopping, with fewer crowds and lower hotel rates."
+          ]
+        }
+      ],
+      "ctaButton": {
+        "text": "Plan your ideal trip with VBooking",
+        "icon": "/images/icons/arrow2.svg",
+        "href": "#booking"
+      },
+      "months": [
+        { "name": "Jan", "value": 80, "hot": false },
+        { "name": "Feb", "value": 90, "hot": false },
+        { "name": "Mar", "value": 100, "hot": false },
+        { "name": "Apr", "value": 109, "hot": false },
+        { "name": "May", "value": 120, "hot": false },
+        { "name": "Jun", "value": 129, "hot": false },
+        { "name": "Jul", "value": 135, "hot": true },
+        { "name": "Aug", "value": 129, "hot": true },
+        { "name": "Sep", "value": 109, "hot": true },
+        { "name": "Oct", "value": 109, "hot": true },
+        { "name": "Nov", "value": 100, "hot": true },
+        { "name": "Dec", "value": 80, "hot": true }
+      ]
+    }
+  },
+  "adsHeader": {
+    "specialOffer": "Special Offer!",
+    "endsIn": "Ends in",
+    "days": "days",
+    "hours": "hours",
+    "minutes": "minutes",
+    "seconds": "seconds",
+    "bookNow": "Book Now",
+    "comingSoon": "V Booking Community - Coming Soon!",
+    "notifyMe": "Notify Me"
+  },
+  "footer": {
+    "resources": "Resources",
+    "explore": "Explore",
+    "business": "Do Business",
+    "community": "Our Community",
+    "contact": "Contact",
+    "connect": "Connect with us",
+    "awards": "Awards: Best Travel Tech 2022",
+    "trusted": "Trusted by 10,000+ agents globally",
+    "payments": "Secure Payments:",
+    "copyright": " 2025 VBooking. All rights reserved. Designed and Powered by VBooking Tech Solutions.",
+    "resourcesBlog": "Blog",
+    "resourcesFAQs": "FAQs",
+    "resourcesPress": "Press",
+    "resourcesPrivacyPolicy": "Privacy Policy",
+    "resourcesCaseStudy": "Case Study",
+    "resourcesTermsOfUse": "Terms of Use",
+    "exploreDestinations": "Destinations",
+    "exploreHotels": "Hotels",
+    "exploreHolidayPackage": "Holiday Package",
+    "exploreRestaurants": "Restaurants",
+    "exploreHomeRental": "Home Rental",
+    "exploreTravelDeal": "Travel Deal",
+    "exploreToursAttraction": "Tours & Attraction",
+    "exploreCarRental": "Car Rental",
+    "businessListYourProperty": "List your property",
+    "businessClaimYourBusiness": "Claim your business",
+    "businessVB2BTravelSuite": "VB2B Travel Suite",
+    "businessTravelExpertProgram": "Travel Expert Program",
+    "businessAgentPortalLogin": "Agent Portal Login",
+    "communityJoinAsTraveler": "Join as a traveler",
+    "communityAcademy": "Academy",
+    "communityMoments": "Moments",
+    "communityVBookingHub": "VBooking Hub",
+    "communityFindTravelExpert": "Find Travel Expert",
+    "communityMemberset": "Memberset",
+    "contactAboutUs": "About us",
+    "contactContactUs": "Contact us",
+    "contactEnquiries": "Enquiries",
+    "contactInvestorRelations": "Investor relations",
+    "contactPartnerWithUs": "Partner with us",
+    "contactEmail": "info@booking.ai"
+  }
+}
